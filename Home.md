@@ -30,7 +30,9 @@ The wireframe explains about the local traffic from source location to the desti
 
 # OUTPUT SCREENSHOTS
 
-DETAILS OF THE WEBSITE Initially there are two buttons, login and register buttons. On clicking the register page, it transitions to the register page. And, on clicking on the login page, it transitions to the home page and there is the local storage to store the details of the user. On clicking main , it transfers to the main page.
+DETAILS OF THE WEBSITE
+
+Initially there are two buttons, login and register buttons. On clicking the register page, it transitions to the register page. And, on clicking on the login page, it transitions to the home page and there is the local storage to store the details of the user. On clicking main , it transfers to the main page.
 
 LOGIN PAGE
 
