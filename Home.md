@@ -75,3 +75,49 @@ The ides involved is to show the traffic situation between the places from the s
 
 ![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/Traffic%20map.png)
 
+
+
+# JSLINT SCREENSHOTS
+
+The screenshots are embedded into it so as to check the quality of the code associated in it.It also checks the code line to line and shows us the warnings in it.With this,the code can be written without any warnings.
+
+Login_Page_JSLINT_SCREENSHOTS
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/a_Login%20page%20javascript-1.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/b_Login%20page%20javascript-2.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/c_Login%20Page%20javascript-3.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/d_Login%20page%20javascript-4.PNG)
+
+
+Register_Page_JSLINT_Screenshots
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/e_RegisterPage%201%20JSLINT.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/f_RegisterPage%202%20JSLINT.PNG)
+
+
+Home_Page_JSLINT_Screenshots
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/g_Home%20page%20javascript%201.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/h_Home%20page%20javascript%202.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/i_Home%20page%20javascript%203.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/j_Home%20page%20javascript%204.PNG)
+
+
+![](https://github.com/Avinash2205/Lab-Assignment-2/blob/master/Documentation/k_Home%20page%20javascript%205.PNG)
+
+The above screenshots explain the JSLINT CODE QUALITY associated with it.
